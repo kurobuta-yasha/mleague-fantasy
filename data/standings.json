@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:57:49+09:00",
+  "updated_at": "2026-12-01T19:16:48+09:00",
   "source": "https://m-league.jp/api/mleague/data?kind=ranking",
   "teams": [
     {
@@ -23,13 +23,13 @@
     {
       "name": "TEAM RAIDEN / 雷電",
       "point": 119.2,
-      "games": 68,
+      "games": 69,
       "games_total": 120
     },
     {
       "name": "KONAMI麻雀格闘倶楽部",
       "point": 58.5,
-      "games": 68,
+      "games": 69,
       "games_total": 120
     },
     {
@@ -41,13 +41,13 @@
     {
       "name": "U-NEXT Pirates",
       "point": -270.0,
-      "games": 68,
+      "games": 69,
       "games_total": 120
     },
     {
       "name": "渋谷ABEMAS",
       "point": -345.7,
-      "games": 70,
+      "games": 71,
       "games_total": 120
     },
     {
