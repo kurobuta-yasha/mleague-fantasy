@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-02T22:10:51+09:00",
+  "updated_at": "2026-12-04T02:23:38+09:00",
   "source": "https://m-league.jp/api/mleague/data?kind=ranking",
   "teams": [
     {
       "name": "KADOKAWAサクラナイツ",
-      "point": 473.0,
-      "games": 70,
+      "point": 528.5,
+      "games": 72,
       "games_total": 120
     },
     {
       "name": "赤坂ドリブンズ",
-      "point": 384.9,
-      "games": 70,
+      "point": 374.0,
+      "games": 72,
       "games_total": 120
     },
     {
       "name": "セガサミーフェニックス",
-      "point": 283.4,
-      "games": 70,
+      "point": 347.6,
+      "games": 72,
       "games_total": 120
     },
     {
       "name": "TEAM RAIDEN / 雷電",
-      "point": 199.5,
-      "games": 70,
+      "point": 159.5,
+      "games": 72,
       "games_total": 120
     },
     {
@@ -34,26 +34,26 @@
     },
     {
       "name": "KONAMI麻雀格闘倶楽部",
-      "point": 8.3,
-      "games": 70,
+      "point": -14.6,
+      "games": 72,
       "games_total": 120
     },
     {
       "name": "U-NEXT Pirates",
-      "point": -165.0,
-      "games": 70,
-      "games_total": 120
-    },
-    {
-      "name": "BEAST X",
-      "point": -346.3,
-      "games": 70,
+      "point": -244.7,
+      "games": 72,
       "games_total": 120
     },
     {
       "name": "EX風林火山",
-      "point": -394.4,
-      "games": 70,
+      "point": -338.2,
+      "games": 72,
+      "games_total": 120
+    },
+    {
+      "name": "BEAST X",
+      "point": -368.7,
+      "games": 72,
       "games_total": 120
     },
     {
