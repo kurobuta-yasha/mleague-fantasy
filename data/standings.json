@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T16:42:59+09:00",
+  "updated_at": "2026-12-11T17:46:13+09:00",
   "source": "https://m-league.jp/api/mleague/data?kind=ranking",
   "teams": [
     {
       "name": "赤坂ドリブンズ",
       "point": 532.4,
-      "games": 78,
+      "games": 79,
       "games_total": 120
     },
     {
@@ -23,19 +23,19 @@
     {
       "name": "EARTH JETS",
       "point": 133.1,
-      "games": 78,
+      "games": 79,
       "games_total": 120
     },
     {
       "name": "TEAM RAIDEN / 雷電",
       "point": 7.8,
-      "games": 78,
+      "games": 79,
       "games_total": 120
     },
     {
       "name": "KONAMI麻雀格闘倶楽部",
       "point": -49.3,
-      "games": 78,
+      "games": 79,
       "games_total": 120
     },
     {
