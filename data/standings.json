@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-15T22:35:35+09:00",
+  "updated_at": "2026-12-16T00:50:46+09:00",
   "source": "https://m-league.jp/api/mleague/data?kind=ranking",
   "teams": [
     {
       "name": "赤坂ドリブンズ",
-      "point": 509.6,
+      "point": 514.0,
       "games": 84,
       "games_total": 120
     },
     {
       "name": "KADOKAWAサクラナイツ",
-      "point": 330.4,
+      "point": 397.6,
       "games": 84,
       "games_total": 120
     },
@@ -22,7 +22,7 @@
     },
     {
       "name": "TEAM RAIDEN / 雷電",
-      "point": 185.3,
+      "point": 164.7,
       "games": 82,
       "games_total": 120
     },
@@ -58,7 +58,7 @@
     },
     {
       "name": "渋谷ABEMAS",
-      "point": -612.8,
+      "point": -663.8,
       "games": 84,
       "games_total": 120
     }
