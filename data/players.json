@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:41:05+09:00",
+  "updated_at": "2026-12-22T08:55:47+09:00",
   "source": "https://m-league.jp/api/mleague/data?kind=stats",
   "players": [
     {
@@ -524,7 +524,7 @@
       "last_avoid_rate": 0.7222,
       "best_score": 80700,
       "avg_win": 6436.9565,
-      "call_rate": 0.267,
+      "call_rate": 0.2715,
       "riichi_rate": 0.2715,
       "win_rate": 0.2081,
       "deal_in_rate": 0.1357,
